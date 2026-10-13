@@ -108,7 +108,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '闇黑龍王',
     difficulties: [
       { difficulty: '簡單', crystalValue: 511_000, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 586_600, resetCycle: 'daily', maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 586_600, resetCycle: 'daily', maxPartySize: 6 },
       { difficulty: '渾沌', crystalValue: 783_300, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
