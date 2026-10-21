@@ -3,6 +3,52 @@ import type { PresetTaskGroup } from '@/lib/presetTasks';
 /** 依角色等級展開成多筆區域每日任務的預設任務群組 */
 export const PRESET_TASK_GROUPS: PresetTaskGroup[] = [
   {
+    id: 'pre-overdrive-season-quest',
+    label: 'OVERDRIVE倒數 - 擊殺怪物',
+    pickerCategory: 'OVERDRIVE倒數',
+    taskCategory: 'OVERDRIVE倒數',
+    resetCycle: 'season',
+    zones: [
+      { name: '擊殺 10000 隻怪物', minLevel: 101 },
+      { name: '擊殺 50000 隻怪物', minLevel: 101 },
+      { name: '擊殺 100000 隻怪物', minLevel: 101 },
+      { name: '擊殺 150000 隻怪物', minLevel: 101 },
+      { name: '擊殺 200000 隻怪物', minLevel: 101 },
+    ],
+    expiresAt: '2026-12-01',
+    addedAt: '2026-11-04',
+  },
+  {
+    id: 'starry-circus-kerning-city-claw-crane',
+    label: '搖滾音樂節幸運箱',
+    pickerCategory: '星夜馬戲團in墮落城市',
+    taskCategory: '星夜馬戲團in墮落城市',
+    resetCycle: 'weekly',
+    weeklyResetDay: 3,
+    zones: [
+      { name: '每日抓抓樂 (1)', minLevel: 200 },
+      { name: '每日抓抓樂 (2)', minLevel: 200 },
+      { name: '每日抓抓樂 (3)', minLevel: 200 },
+    ],
+    expiresAt: '2026-12-01',
+    addedAt: '2026-10-21',
+  },
+  {
+    id: 'starry-circus-kerning-city-weekly-check-in',
+    label: '墮落城市搖滾慶典 - 每周簽到',
+    pickerCategory: '星夜馬戲團in墮落城市',
+    taskCategory: '星夜馬戲團in墮落城市',
+    resetCycle: 'weekly',
+    weeklyResetDay: 3,
+    zones: [
+      { name: '設計師升級任務簽到 (1)', minLevel: 200 },
+      { name: '設計師升級任務簽到 (2)', minLevel: 200 },
+      { name: '設計師升級任務簽到 (3)', minLevel: 200 },
+    ],
+    expiresAt: '2026-12-01',
+    addedAt: '2026-10-21',
+  },
+  {
     id: 'lucid-weekly-quests',
     label: '變身燃燒：露希妲 - 每周任務',
     pickerCategory: '變身燃燒：露希妲',
