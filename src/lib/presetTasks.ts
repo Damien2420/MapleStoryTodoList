@@ -18,7 +18,7 @@ export interface PresetTask {
   expiresAt?: string;
   /** 來源 id,用於建立任務時回填 CharacterTask.presetId;群組展開出的任務會設成群組 id,未設定則視為自己的 id */
   sourceId?: string;
-  /** 上架日期(YYYY-MM-DD),用於「新增任務」挑選清單判斷分類是否顯示 NEW 標籤;未設定代表不參與新舊判斷 */
+  /** 上架日期(YYYY-MM-DD),當天 00:00 前不會出現在「新增任務」挑選清單,上架後 7 天內所屬分類顯示 NEW 標籤;未設定代表一直在架上且不參與新舊判斷 */
   addedAt?: string;
 }
 
@@ -48,7 +48,7 @@ export interface PresetTaskGroup {
   active?: boolean;
   /** 活動/限時群組的最後一天(YYYY-MM-DD),當天結束後自動視為已下架;未設定代表無期限 */
   expiresAt?: string;
-  /** 上架日期(YYYY-MM-DD),用於「新增任務」挑選清單判斷分類是否顯示 NEW 標籤;未設定代表不參與新舊判斷 */
+  /** 上架日期(YYYY-MM-DD),當天 00:00 前整個群組不會出現在「新增任務」挑選清單,上架後 7 天內所屬分類顯示 NEW 標籤;未設定代表一直在架上且不參與新舊判斷 */
   addedAt?: string;
 }
 
@@ -75,6 +75,18 @@ export function isRecentlyAdded(addedAt: string, now: Date = new Date()): boolea
   added.setHours(0, 0, 0, 0);
   const diffDays = Math.floor((now.getTime() - added.getTime()) / 86_400_000);
   return diffDays >= 0 && diffDays < NEW_CATEGORY_WINDOW_DAYS;
+}
+
+/**
+ * 判斷上架日期(YYYY-MM-DD)是否還沒到,當天 00:00(本地時間)起才算上架,用於「新增任務」挑選清單隱藏尚未上架的項目。
+ * @param addedAt 上架日期;未設定代表一直都在架上
+ * @param now 目前時間
+ * @returns 尚未上架回傳 true
+ */
+export function isNotYetAdded(addedAt: string | undefined, now: Date = new Date()): boolean {
+  if (!addedAt) return false;
+  const [year, month, day] = addedAt.split('-').map(Number);
+  return now.getTime() < new Date(year, month - 1, day).getTime();
 }
 
 /** 群組內角色等級可進入的區域(依 minLevel 由低到高) */
