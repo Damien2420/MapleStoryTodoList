@@ -1,5 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { findAddedPresetIds } from './presetTasks';
+import { findAddedPresetIds, isNotYetAdded } from './presetTasks';
+
+describe('isNotYetAdded', () => {
+  it('上架日前一天尚未上架', () => {
+    expect(isNotYetAdded('2026-11-01', new Date(2026, 9, 31, 23, 59))).toBe(true);
+  });
+
+  it('上架日當天 00:00 起即上架', () => {
+    expect(isNotYetAdded('2026-11-01', new Date(2026, 10, 1, 0, 0))).toBe(false);
+  });
+
+  it('未設定上架日視為一直在架上', () => {
+    expect(isNotYetAdded(undefined, new Date(2026, 10, 1))).toBe(false);
+  });
+});
 
 describe('findAddedPresetIds', () => {
   it('角色已有同名任務的一般預設任務視為已加入', () => {

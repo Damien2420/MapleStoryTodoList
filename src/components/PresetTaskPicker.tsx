@@ -10,6 +10,7 @@ import {
   PRESET_TASKS,
   PRESET_TASK_GROUPS,
   isPresetExpired,
+  isNotYetAdded,
   isPresetGroupUnlocked,
   isRecentlyAdded,
   sortByCategoryOrder,
@@ -44,7 +45,7 @@ function isCategoryDone(items: PickableItem[]): boolean {
 }
 
 /**
- * 預設任務多選清單:依分類分組顯示,勾選後可一次套用多筆任務範本;地區群組會依角色等級鎖定;
+ * 預設任務多選清單:依分類分組顯示,勾選後可一次套用多筆任務範本;已下架或尚未到上架日(addedAt)的項目不顯示;地區群組會依角色等級鎖定;
  * 角色已經有的任務標示已加入並鎖住;7 天內新上架的分類會標示 NEW 並排到最前面。
  * 每個分類可收合,預設展開規則見 getInitialOpenCategories(全部已加入的分類預設收合)。
  */
@@ -61,7 +62,7 @@ export function PresetTaskPicker({ selectedIds, onToggle, characterLevel, addedI
     };
 
     for (const group of PRESET_TASK_GROUPS) {
-      if (isPresetExpired(group.id)) continue;
+      if (isPresetExpired(group.id) || isNotYetAdded(group.addedAt)) continue;
       const unlocked = isPresetGroupUnlocked(group, characterLevel);
       const added = addedIds?.has(group.id) ?? false;
       pushItem(group.pickerCategory, {
@@ -79,7 +80,7 @@ export function PresetTaskPicker({ selectedIds, onToggle, characterLevel, addedI
     }
 
     for (const task of PRESET_TASKS) {
-      if (isPresetExpired(task.id)) continue;
+      if (isPresetExpired(task.id) || isNotYetAdded(task.addedAt)) continue;
       const added = addedIds?.has(task.id) ?? false;
       pushItem(task.category, {
         id: task.id,
