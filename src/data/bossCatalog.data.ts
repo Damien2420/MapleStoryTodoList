@@ -298,7 +298,17 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     id: 'kai',
     name: '凱伊',
     category: 'season',
-    expiresAt: '2026-10-20',
+    expiresAt: '2027-04-06',
+    difficulties: [
+      { difficulty: '普通', crystalValue: 0, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 1 },
+      { difficulty: '困難', crystalValue: 0, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 1 },
+    ],
+  },
+  {
+    id: 'merin',
+    name: '梅琳',
+    category: 'season',
+    expiresAt: '2027-04-06',
     difficulties: [
       { difficulty: '普通', crystalValue: 0, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 1 },
       { difficulty: '困難', crystalValue: 0, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 1 },
