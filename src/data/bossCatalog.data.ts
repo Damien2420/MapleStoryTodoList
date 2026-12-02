@@ -35,7 +35,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '希拉',
     difficulties: [
       { difficulty: '普通', crystalValue: 463_500, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 1_336_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 1_336_000, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
   {
@@ -130,14 +130,14 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '粉豆',
     difficulties: [
       { difficulty: '普通', crystalValue: 813_700, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 1_526_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 1_526_000, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
   {
     id: 'cygnus',
     name: '西格諾斯',
     difficulties: [
-      { difficulty: '普通', crystalValue: 1_742_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 1_742_000, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
   {

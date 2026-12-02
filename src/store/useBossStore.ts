@@ -20,6 +20,7 @@ import {
   migrateBossRemoveOrder,
 } from '@/lib/schemaMigrations';
 import { recordTombstone, type Tombstone } from '@/lib/tombstone';
+import { reconcileBossesWithCatalog } from '@/lib/bossCatalogReconcile';
 import { nextTimestamp } from '@/lib/timestamp';
 
 /** 使用者在新增BOSS對話框中勾選的單筆VIP重置券選取項目 */
@@ -48,6 +49,8 @@ interface BossState {
   restoreBoss: (boss: CharacterBossTrackList) => void;
   removeBossesForCharacter: (characterId: string) => void;
   runResetCheck: (settings: Settings) => void;
+  /** 依目前的 BOSS 目錄校正既有紀錄的收益、週期與已刪除難度(衍生修正,不更新 updatedAt) */
+  reconcileWithCatalog: () => void;
 }
 
 export const useBossStore = create<BossState>()(
@@ -245,9 +248,19 @@ export const useBossStore = create<BossState>()(
           return changed ? { bosses } : state;
         });
       },
+      reconcileWithCatalog: () => {
+        set((state) => {
+          const result = reconcileBossesWithCatalog(state.bosses, state.deletedIds);
+          return result.bosses === state.bosses && result.tombstones === state.deletedIds
+            ? state
+            : { bosses: result.bosses, deletedIds: result.tombstones };
+        });
+      },
     }),
     {
       name: 'maplestory-todolist-bosses',
+      // 每次從本機載入後都依目前目錄校正一次,目錄改價/改週期不必另外升 schema 版本
+      onRehydrateStorage: () => (state) => state?.reconcileWithCatalog(),
       // schema 版本:改動 CharacterBossTrackList 持久化結構(改名/刪除/改語意)時 version +1 並補 migrate,
       // 且需同步檢查 backupPayload.ts 的 CURRENT_VERSION/MIGRATIONS 是否也要升版
       version: 3,
