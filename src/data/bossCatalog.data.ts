@@ -18,7 +18,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     difficulties: [
       { difficulty: '簡單', crystalValue: 115_800, resetCycle: 'daily', maxPartySize: 6 },
       { difficulty: '普通', crystalValue: 384_000, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 7_059_750, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 6_354_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -27,7 +27,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     difficulties: [
       { difficulty: '簡單', crystalValue: 318_300, resetCycle: 'daily', maxPartySize: 6 },
       { difficulty: '普通', crystalValue: 1_501_700, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 8_819_007, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 7_937_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -35,7 +35,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '希拉',
     difficulties: [
       { difficulty: '普通', crystalValue: 463_500, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 6_677_700, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 1_336_000, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
   {
@@ -59,7 +59,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     difficulties: [
       { difficulty: '簡單', crystalValue: 396_500, resetCycle: 'daily', maxPartySize: 6 },
       { difficulty: '困難', crystalValue: 1_543_700, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 20_088_150, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 12_053_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -67,7 +67,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '血腥皇后',
     difficulties: [
       { difficulty: '普通', crystalValue: 560_800, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 7_682_035, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 6_914_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -75,7 +75,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '比艾樂',
     difficulties: [
       { difficulty: '普通', crystalValue: 560_800, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 7_313_306, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 6_582_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -83,7 +83,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '斑斑',
     difficulties: [
       { difficulty: '普通', crystalValue: 560_800, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 7_693_781, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 6_924_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -91,7 +91,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '貝倫',
     difficulties: [
       { difficulty: '普通', crystalValue: 560_800, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 9_070_003, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 8_163_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
@@ -123,30 +123,29 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
   {
     id: 'princess-no',
     name: '濃姬',
-    difficulties: [{ difficulty: '普通', crystalValue: 18_500_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 }],
+    difficulties: [{ difficulty: '普通', crystalValue: 11_100_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 }],
   },
   {
     id: 'pink-bean',
     name: '粉豆',
     difficulties: [
       { difficulty: '普通', crystalValue: 813_700, resetCycle: 'daily', maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 7_630_700, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 1_526_000, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
   {
     id: 'cygnus',
     name: '西格諾斯',
     difficulties: [
-      { difficulty: '簡單', crystalValue: 5_307_400, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '普通', crystalValue: 8_709_400, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 1_742_000, resetCycle: 'daily', maxPartySize: 6 },
     ],
   },
   {
     id: 'lotus',
     name: '史烏',
     difficulties: [
-      { difficulty: '普通', crystalValue: 27_207_040, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 91_900_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 16_324_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 64_330_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
       { difficulty: '極限', crystalValue: 323_500_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
@@ -154,95 +153,95 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     id: 'damien',
     name: '戴米安',
     difficulties: [
-      { difficulty: '普通', crystalValue: 28_843_452, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 85_700_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 17_306_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 59_990_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'lucid',
     name: '露希妲',
     difficulties: [
-      { difficulty: '簡單', crystalValue: 53_800_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '普通', crystalValue: 64_300_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 102_400_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '簡單', crystalValue: 32_280_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 38_580_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 71_680_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'will',
     name: '威爾',
     difficulties: [
-      { difficulty: '簡單', crystalValue: 57_400_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '普通', crystalValue: 74_200_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 127_400_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '簡單', crystalValue: 34_440_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 44_520_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 89_180_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'guardian-angel-slime',
     name: '守護天使綠水靈',
     difficulties: [
-      { difficulty: '普通', crystalValue: 43_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 126_500_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 25_800_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 88_550_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'gloom',
     name: '戴斯克',
     difficulties: [
-      { difficulty: '普通', crystalValue: 79_500_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 111_200_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 47_700_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 77_840_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'verus-hilla',
     name: '真希拉',
     difficulties: [
-      { difficulty: '普通', crystalValue: 124_400_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 145_200_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 87_080_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 101_640_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'darknell',
     name: '頓凱爾',
     difficulties: [
-      { difficulty: '普通', crystalValue: 84_700_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 126_200_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 50_820_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 93_388_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'black-mage',
     name: '黑魔法師',
     difficulties: [
-      { difficulty: '困難', crystalValue: 990_841_916, resetCycle: 'monthly', maxPartySize: 6 },
-      { difficulty: '極限', crystalValue: 3_000_000_000, resetCycle: 'monthly', maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 600_000_000, resetCycle: 'monthly', maxPartySize: 6 },
+      { difficulty: '極限', crystalValue: 2_400_000_000, resetCycle: 'monthly', maxPartySize: 6 },
     ],
   },
   {
     id: 'seren',
     name: '受選的賽蓮',
     difficulties: [
-      { difficulty: '普通', crystalValue: 114_980_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 271_600_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '極限', crystalValue: 724_200_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 127_330_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 249_872_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '極限', crystalValue: 818_346_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'kalos',
     name: '卡洛斯',
     difficulties: [
-      { difficulty: '簡單', crystalValue: 236_900_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '普通', crystalValue: 309_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '渾沌', crystalValue: 618_800_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '極限', crystalValue: 1_237_100_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '簡單', crystalValue: 225_055_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 284_280_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '渾沌', crystalValue: 550_732_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '極限', crystalValue: 1_583_488_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'first-adversary',
     name: '最初的敵對者',
     difficulties: [
-      { difficulty: '簡單', crystalValue: 252_700_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '普通', crystalValue: 371_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '困難', crystalValue: 682_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '極限', crystalValue: 1_344_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '簡單', crystalValue: 240_065_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '普通', crystalValue: 305_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '困難', crystalValue: 763_840_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '極限', crystalValue: 1_814_400_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
   {
@@ -250,41 +249,41 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '咖凌',
     difficulties: [
       { difficulty: '簡單', crystalValue: 258_300_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '普通', crystalValue: 361_700_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '困難', crystalValue: 721_100_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
-      { difficulty: '極限', crystalValue: 1_443_300_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '普通', crystalValue: 405_104_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '困難', crystalValue: 807_632_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
+      { difficulty: '極限', crystalValue: 2_020_620_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 6 },
     ],
   },
   {
     id: 'limbo',
     name: '林波',
     difficulties: [
-      { difficulty: '普通', crystalValue: 420_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '困難', crystalValue: 749_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '普通', crystalValue: 525_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '困難', crystalValue: 898_800_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
   {
     id: 'baldrix',
     name: '巴德利斯',
     difficulties: [
-      { difficulty: '普通', crystalValue: 560_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '困難', crystalValue: 840_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '普通', crystalValue: 694_400_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '困難', crystalValue: 1_108_800_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
   {
     id: 'radiant-ominous-star',
     name: '燦爛的凶星',
     difficulties: [
-      { difficulty: '普通', crystalValue: 355_320_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '困難', crystalValue: 817_510_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '普通', crystalValue: 397_959_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '困難', crystalValue: 981_012_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
   {
     id: 'yubitae',
     name: '尤比太',
     difficulties: [
-      { difficulty: '普通', crystalValue: 705_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '困難', crystalValue: 1_368_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '普通', crystalValue: 789_600_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '困難', crystalValue: 1_941_520_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
   {
@@ -292,7 +291,7 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     name: '瑪麗西亞',
     difficulties: [
       { difficulty: '普通', crystalValue: 150_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
-      { difficulty: '終極', crystalValue: 1_500_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '終極', crystalValue: 2_175_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
     ],
   },
   {
