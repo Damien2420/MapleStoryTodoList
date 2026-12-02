@@ -41,6 +41,7 @@ export const VIP_BOSS_MAPPING: Record<VipTicketLevel, VipBossMapping[]> = {
   上: [
     { bossCatalogId: 'limbo', difficulties: ['普通', '困難'] }, // 林波
     { bossCatalogId: 'baldrix', difficulties: ['普通', '困難'] }, // 巴德洛斯
+    { bossCatalogId: 'berona', difficulties: ['簡單', '普通', '困難'] }, // 貝蘿娜
   ],
   終極: [
     { bossCatalogId: 'lotus', difficulties: ['極限'] }, // 史烏

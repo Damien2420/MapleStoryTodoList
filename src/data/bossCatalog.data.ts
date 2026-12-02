@@ -296,6 +296,15 @@ export const BOSS_CATALOG: BossCatalogEntry[] = [
     ],
   },
   {
+    id: 'berona',
+    name: '貝蘿娜',
+    difficulties: [
+      { difficulty: '簡單', crystalValue: 268_500_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '普通', crystalValue: 500_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+      { difficulty: '困難', crystalValue: 1_055_000_000, resetCycle: 'weekly', weeklyResetDay: 4, maxPartySize: 3 },
+    ],
+  },
+  {
     id: 'kai',
     name: '凱伊',
     category: 'season',
