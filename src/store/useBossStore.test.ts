@@ -179,11 +179,11 @@ describe('useBossStore.changeBossDifficulty', () => {
         difficulty: '簡單',
         resetCycle: 'weekly',
         weeklyResetDay: 2,
-        crystalValue: 53_800_000,
+        crystalValue: 32_280_000,
       }),
     ]);
     useBossStore.getState().changeBossDifficulty('b1', '困難');
-    expect(findBoss('b1')).toMatchObject({ difficulty: '困難', weeklyResetDay: 4, crystalValue: 102_400_000 });
+    expect(findBoss('b1')).toMatchObject({ difficulty: '困難', weeklyResetDay: 4, crystalValue: 71_680_000 });
   });
 
   it('攻略人數超過新難度上限時夾到上限(史烏困難 5 人換成極限剩 3 人)', () => {
@@ -237,7 +237,7 @@ describe('useBossStore.changeBossDifficulty', () => {
         resetCycle: 'weekly',
         category: 'vip',
         vipTicketLevel: '中',
-        crystalValue: 27_207_040,
+        crystalValue: 16_324_000,
       }),
     ]);
     useBossStore.getState().changeBossDifficulty('b1', '極限');
@@ -247,7 +247,7 @@ describe('useBossStore.changeBossDifficulty', () => {
     const boss = findBoss('b1');
     expect(boss).toMatchObject({
       difficulty: '困難',
-      crystalValue: 91_900_000,
+      crystalValue: 64_330_000,
       category: 'vip',
       vipTicketLevel: '中',
       resetCycle: 'weekly',

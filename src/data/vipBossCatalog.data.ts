@@ -20,7 +20,7 @@ export const VIP_BOSS_MAPPING: Record<VipTicketLevel, VipBossMapping[]> = {
     { bossCatalogId: 'crimson-queen', difficulties: ['渾沌'] }, // 血腥皇后
     { bossCatalogId: 'vellum', difficulties: ['渾沌'] }, // 貝倫
     { bossCatalogId: 'pink-bean', difficulties: ['渾沌'] }, // 粉豆
-    { bossCatalogId: 'cygnus', difficulties: ['簡單', '普通'] }, // 西格諾斯
+    { bossCatalogId: 'cygnus', difficulties: ['普通'] }, // 西格諾斯
     { bossCatalogId: 'princess-no', difficulties: ['普通'] }, // 濃姬
   ],
   中: [
