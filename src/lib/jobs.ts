@@ -12,7 +12,7 @@ export const JOB_GROUPS = [
   { group: '英雄團', jobs: ['狂狼勇士', '龍魔導士', '精靈遊俠', '幻影俠盜', '隱月', '夜光'] },
   {
     group: '末日反抗軍',
-    jobs: ['爆拳槍神', '煉獄巫師', '狂豹獵人', '機甲戰神', '傑諾', '惡魔殺手', '惡魔復仇者', '蕾媞'],
+    jobs: ['爆拳槍神', '煉獄巫師', '狂豹獵人', '機甲戰神', '傑諾', '惡魔殺手', '惡魔復仇者'],
   },
   { group: '超新星', jobs: ['凱撒', '凱殷', '卡蒂娜', '天使破壞者'] },
   { group: '雷普', jobs: ['阿戴爾', '伊利恩', '卡莉', '亞克'] },
@@ -21,5 +21,6 @@ export const JOB_GROUPS = [
   { group: '超越者', jobs: ['神之子'] },
   { group: '曉之陣', jobs: ['劍豪', '陰陽師'] },
   { group: '江湖', jobs: ['琳恩', '墨玄'] },
+  { group: '魔族', jobs: ['蕾媞'] },
 ] as const;
 export type JobGroup = (typeof JOB_GROUPS)[number]['group'];
