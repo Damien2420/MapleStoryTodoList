@@ -21,5 +21,6 @@ export const JOB_GROUPS = [
   { group: '超越者', jobs: ['神之子'] },
   { group: '曉之陣', jobs: ['劍豪', '陰陽師'] },
   { group: '江湖', jobs: ['琳恩', '墨玄'] },
+  { group: '魔族', jobs: ['蕾媞'] },
 ] as const;
 export type JobGroup = (typeof JOB_GROUPS)[number]['group'];

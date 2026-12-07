@@ -134,6 +134,41 @@ describe('useBossStore migration v2 -> v3', () => {
   });
 });
 
+describe('useBossStore 載入時依目錄校正', () => {
+  beforeEach(() => {
+    localStorage.clear();
+    vi.resetModules();
+  });
+
+  it('本機存的舊收益/舊週期在載入後改成目錄值,目錄已刪除的難度移除並留下墓碑', async () => {
+    const base = {
+      characterId: 'c1',
+      partySize: 1,
+      checked: false,
+      lastResetAt: '2026-01-01T00:00:00.000Z',
+      updatedAt: '2026-01-01T00:00:00.000Z',
+    };
+    localStorage.setItem(
+      'maplestory-todolist-bosses',
+      JSON.stringify({
+        state: {
+          bosses: [
+            { ...base, id: 'hilla-hard', bossName: '希拉', bossCatalogId: 'hilla', difficulty: '困難', resetCycle: 'weekly', weeklyResetDay: 4, crystalValue: 6_677_700 },
+            { ...base, id: 'cygnus-easy', bossName: '西格諾斯', bossCatalogId: 'cygnus', difficulty: '簡單', resetCycle: 'weekly', weeklyResetDay: 4, crystalValue: 5_307_400 },
+          ],
+          deletedIds: [],
+        },
+        version: 3,
+      }),
+    );
+    const { useBossStore: freshStore } = await import('@/store/useBossStore');
+    const { bosses, deletedIds } = freshStore.getState();
+    expect(bosses).toHaveLength(1);
+    expect(bosses[0]).toMatchObject({ id: 'hilla-hard', resetCycle: 'daily', crystalValue: 1_336_000 });
+    expect(deletedIds.map((t) => t.id)).toEqual(['cygnus-easy']);
+  });
+});
+
 /** 建立測試用的完整 BOSS 追蹤紀錄,預設為炎魔普通(日王),可用 overrides 覆寫 */
 function makeTracked(overrides: Partial<CharacterBossTrackList>): CharacterBossTrackList {
   return {
@@ -179,11 +214,11 @@ describe('useBossStore.changeBossDifficulty', () => {
         difficulty: '簡單',
         resetCycle: 'weekly',
         weeklyResetDay: 2,
-        crystalValue: 53_800_000,
+        crystalValue: 32_280_000,
       }),
     ]);
     useBossStore.getState().changeBossDifficulty('b1', '困難');
-    expect(findBoss('b1')).toMatchObject({ difficulty: '困難', weeklyResetDay: 4, crystalValue: 102_400_000 });
+    expect(findBoss('b1')).toMatchObject({ difficulty: '困難', weeklyResetDay: 4, crystalValue: 71_680_000 });
   });
 
   it('攻略人數超過新難度上限時夾到上限(史烏困難 5 人換成極限剩 3 人)', () => {
@@ -237,7 +272,7 @@ describe('useBossStore.changeBossDifficulty', () => {
         resetCycle: 'weekly',
         category: 'vip',
         vipTicketLevel: '中',
-        crystalValue: 27_207_040,
+        crystalValue: 16_324_000,
       }),
     ]);
     useBossStore.getState().changeBossDifficulty('b1', '極限');
@@ -247,7 +282,7 @@ describe('useBossStore.changeBossDifficulty', () => {
     const boss = findBoss('b1');
     expect(boss).toMatchObject({
       difficulty: '困難',
-      crystalValue: 91_900_000,
+      crystalValue: 64_330_000,
       category: 'vip',
       vipTicketLevel: '中',
       resetCycle: 'weekly',

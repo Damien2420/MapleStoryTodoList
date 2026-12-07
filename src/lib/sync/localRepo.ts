@@ -36,6 +36,7 @@ export interface LocalRepo {
  * 讀寫帳號、角色、任務、BOSS 與武器 store 的 LocalRepo。
  * write 除了寫回資料與墓碑，還負責兩件不屬於資料本身的事：
  * - 目前選中的角色若已不存在，回退到第一個可用角色（沒有角色時為 null）
+ * - 寫回後依目前 BOSS 目錄校正 BOSS 紀錄（遠端可能是目錄更新前的舊資料）
  * - 寫回後重新跑任務與 BOSS 的重置檢查（遠端較新的版本可能是上個週期勾選的）
  * - 寫回期間暫停武器的衍生計算，全部寫完後依合併結果衍生一次，回傳是否需要推送
  */
@@ -82,6 +83,8 @@ export const storeRepo: LocalRepo = {
         }));
         useTaskStore.setState({ tasks: snapshot.tasks, deletedIds: snapshot.taskTombstones });
         useBossStore.setState({ bosses: snapshot.bosses, deletedIds: snapshot.bossTombstones });
+        // 雲端/備份可能帶回目錄更新前的舊收益或舊週期,寫回後依目前目錄再校正一次
+        useBossStore.getState().reconcileWithCatalog();
         useAccountStore.setState({ accounts: snapshot.accounts, deletedIds: snapshot.accountTombstones });
 
         const { settings } = useSettingsStore.getState();
