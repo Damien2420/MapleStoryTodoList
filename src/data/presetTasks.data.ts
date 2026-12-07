@@ -5,6 +5,33 @@ import type { PresetTask } from '@/lib/presetTasks';
  */
 export const PRESET_TASKS: PresetTask[] = [
   {
+    id: 'ghost-shockwave',
+    name: '幽靈衝擊波 - 小遊戲經驗',
+    category: '終末任務',
+    resetCycle: 'weekly',
+    weeklyResetDay: 4,
+    expiresAt: '2027-02-23',
+    addedAt: '2026-12-02',
+  },
+  {
+    id: 'mission-ultima-weekly',
+    name: '終末任務 - 每周任務 10000 隻',
+    category: '終末任務',
+    resetCycle: 'weekly',
+    weeklyResetDay: 4,
+    expiresAt: '2027-02-23',
+    addedAt: '2026-12-02',
+  },
+  {
+    id: 'mission-ultima-etherion-artifact-weekly',
+    name: '艾特里翁神器 10000 隻',
+    category: '終末任務',
+    resetCycle: 'weekly',
+    weeklyResetDay: 4,
+    expiresAt: '2027-02-23',
+    addedAt: '2026-12-02',
+  },
+  {
     id: 'night-of-yeti',
     name: '雪吉拉之夜 - 每日 1000 分',
     category: '雪吉拉之夜',
