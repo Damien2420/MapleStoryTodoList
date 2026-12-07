@@ -110,7 +110,7 @@ describe('summarizeCharacterCycles', () => {
 
     it('bossCatalogId 已過期的 BOSS 不計入下架日之後的查詢', () => {
       const boss = makeBoss({ bossCatalogId: 'kai', category: 'season', resetCycle: 'weekly' });
-      const summary = summarizeCharacterCycles([], [boss], new Date('2027-05-01'));
+      const summary = summarizeCharacterCycles([], [boss], new Date('2026-12-01'));
       expect(summary.season.bossTotal).toBe(0);
     });
 
